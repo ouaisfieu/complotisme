@@ -1,0 +1,6 @@
+# Observatoire du complotisme
+User-agent: *
+Allow: /
+Disallow: /_generateur/
+
+Sitemap: https://ouaisfieu.github.io/complotisme/sitemap.xml

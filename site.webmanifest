@@ -1,0 +1,19 @@
+{
+  "name": "Observatoire du complotisme",
+  "short_name": "Complotisme",
+  "description": "De Catilina à l'IA générative : un dossier documenté sur le complotisme — définitions, histoire, psychologie, complots réels, diffusion numérique, dérives scientifiques et stratégies de résilience.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#15111f",
+  "theme_color": "#15111f",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    }
+  ]
+}
